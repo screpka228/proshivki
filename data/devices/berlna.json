@@ -1,0 +1,45 @@
+{
+  "codename": "berlna",
+  "names": [
+    "Motorola edge 2021",
+    "XT2141-2"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm SM7325 Snapdragon 778G 5G",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/berlna/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/berlna/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/berlna/"
+  ],
+  "manual": false
+}

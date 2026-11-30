@@ -1,0 +1,52 @@
+{
+  "codename": "a5xelte",
+  "names": [
+    "Samsung Galaxy A5 (2016)",
+    "SM-A510F",
+    "SM-A510F/DS",
+    "SM-A510M",
+    "SM-A510Y",
+    "SM-A510K",
+    "SM-A510L",
+    "SM-A510S",
+    "SM-A5108"
+  ],
+  "brand": "Samsung",
+  "soc": "Samsung Exynos 7580",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a5xelte/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a5xelte/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/a5xelte/"
+  ],
+  "manual": false
+}

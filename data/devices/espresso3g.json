@@ -1,0 +1,47 @@
+{
+  "codename": "espresso3g",
+  "names": [
+    "Samsung Galaxy Tab 2 7.0 (GSM)",
+    "P3100",
+    "P5100",
+    "Samsung Galaxy Tab 2 10.1 (GSM)"
+  ],
+  "brand": "Samsung",
+  "soc": "TI OMAP4430",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/espresso3g/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/espresso3g/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/espresso3g/"
+  ],
+  "manual": false
+}

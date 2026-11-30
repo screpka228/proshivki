@@ -1,0 +1,46 @@
+{
+  "codename": "griffin",
+  "names": [
+    "Motorola moto z",
+    "XT1650-03",
+    "XT1650-05"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm MSM8996 Snapdragon 820",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/griffin/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/griffin/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/griffin/"
+  ],
+  "manual": false
+}

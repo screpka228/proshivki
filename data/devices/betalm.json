@@ -1,0 +1,47 @@
+{
+  "codename": "betalm",
+  "names": [
+    "LG G8s ThinQ",
+    "LM-G810EA",
+    "LM-G810EAW",
+    "LM-G810RA"
+  ],
+  "brand": "LG",
+  "soc": "Qualcomm SM8150 Snapdragon 855",
+  "android_range": null,
+  "bootloader": {
+    "status": "impossible",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "По данным вики LineageOS, загрузчик не разблокируется."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/betalm/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/betalm/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/betalm/"
+  ],
+  "manual": false
+}

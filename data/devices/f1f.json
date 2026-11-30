@@ -1,0 +1,45 @@
+{
+  "codename": "f1f",
+  "names": [
+    "OPPO F1 (International)",
+    "F1f"
+  ],
+  "brand": "OPPO",
+  "soc": "Qualcomm MSM8939 Snapdragon 615",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/f1f/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/f1f/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/f1f/"
+  ],
+  "manual": false
+}

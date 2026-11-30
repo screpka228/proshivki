@@ -1,0 +1,50 @@
+{
+  "codename": "capri",
+  "names": [
+    "Motorola moto g10",
+    "XT2127-1",
+    "XT2127-2",
+    "Motorola moto g10 power",
+    "XT2127-4",
+    "Lenovo K13 Note",
+    "XT2127-3"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm SM4250 Snapdragon 460",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/capri/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/capri/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/capri/"
+  ],
+  "manual": false
+}

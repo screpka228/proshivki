@@ -1,0 +1,50 @@
+{
+  "codename": "ellis",
+  "names": [
+    "Motorola moto g pure",
+    "XT2163-1",
+    "XT2163-2",
+    "XT2163-4",
+    "XT2163-6",
+    "XT2163-7",
+    "XT2163DL"
+  ],
+  "brand": "Motorola",
+  "soc": "MediaTek Helio G25",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/ellis/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/ellis/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/ellis/"
+  ],
+  "manual": false
+}

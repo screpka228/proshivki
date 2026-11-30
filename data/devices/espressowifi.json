@@ -1,0 +1,49 @@
+{
+  "codename": "espressowifi",
+  "names": [
+    "Samsung Galaxy Tab 2 7.0 (Wi-Fi / Wi-Fi + IR)",
+    "P3110",
+    "P3113",
+    "P5110",
+    "P5113",
+    "Samsung Galaxy Tab 2 10.1 (Wi-Fi / Wi-Fi + IR)"
+  ],
+  "brand": "Samsung",
+  "soc": "TI OMAP4430",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/espressowifi/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/espressowifi/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/espressowifi/"
+  ],
+  "manual": false
+}

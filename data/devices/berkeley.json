@@ -1,0 +1,50 @@
+{
+  "codename": "berkeley",
+  "names": [
+    "Huawei Honor View 10",
+    "BKL-AL00",
+    "BKL-AL10",
+    "BKL-AL20",
+    "BKL-L09",
+    "BKL-TL10",
+    "BKL-TL20"
+  ],
+  "brand": "Huawei",
+  "soc": "HiSilicon Kirin 970",
+  "android_range": null,
+  "bootloader": {
+    "status": "impossible",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "По данным вики LineageOS, загрузчик не разблокируется."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/berkeley/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/berkeley/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/berkeley/"
+  ],
+  "manual": false
+}

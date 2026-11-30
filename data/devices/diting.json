@@ -1,0 +1,50 @@
+{
+  "codename": "diting",
+  "names": [
+    "Xiaomi 12T Pro",
+    "22081212UG",
+    "22081212R",
+    "22200414R",
+    "A201XM",
+    "Xiaomi Redmi K50 Ultra",
+    "22081212C"
+  ],
+  "brand": "Xiaomi",
+  "soc": "Qualcomm SM8475 Snapdragon 8+ Gen1",
+  "android_range": null,
+  "bootloader": {
+    "status": "wait",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "Способ установки в вики LineageOS — через Mi Unlock; срок ожидания не указан."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/diting/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/diting/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/diting/"
+  ],
+  "manual": false
+}

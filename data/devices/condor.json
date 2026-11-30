@@ -1,0 +1,47 @@
+{
+  "codename": "condor",
+  "names": [
+    "Motorola moto e",
+    "XT1021",
+    "XT1022",
+    "XT1023"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm MSM8212 Snapdragon 200",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/condor/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/condor/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/condor/"
+  ],
+  "manual": false
+}

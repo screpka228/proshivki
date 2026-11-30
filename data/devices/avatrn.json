@@ -1,0 +1,46 @@
+{
+  "codename": "avatrn",
+  "names": [
+    "Motorola edge 2024",
+    "XT2405-1",
+    "XT2405V"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm SM7435-AB Snapdragon 7s Gen 2",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/avatrn/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/avatrn/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/avatrn/"
+  ],
+  "manual": false
+}

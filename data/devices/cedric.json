@@ -1,0 +1,50 @@
+{
+  "codename": "cedric",
+  "names": [
+    "Motorola moto g5",
+    "XT1670",
+    "XT1671",
+    "XT1672",
+    "XT1675",
+    "XT1676",
+    "XT1677"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm MSM8937 Snapdragon 430",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/cedric/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/cedric/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/cedric/"
+  ],
+  "manual": false
+}

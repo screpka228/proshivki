@@ -1,0 +1,47 @@
+{
+  "codename": "caymanslm",
+  "names": [
+    "LG Velvet 4G",
+    "LM-G910EMW",
+    "LM-G910HM",
+    "LM-G910HMW"
+  ],
+  "brand": "LG",
+  "soc": "Qualcomm SDM845 Snapdragon 845",
+  "android_range": null,
+  "bootloader": {
+    "status": "impossible",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "По данным вики LineageOS, загрузчик не разблокируется."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/caymanslm/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/caymanslm/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/caymanslm/"
+  ],
+  "manual": false
+}

@@ -1,0 +1,48 @@
+{
+  "codename": "gta4l",
+  "names": [
+    "Samsung Galaxy Tab A7 10.4 2020 (LTE)",
+    "SM-T505",
+    "SM-T505C",
+    "SM-T505N",
+    "SM-T507"
+  ],
+  "brand": "Samsung",
+  "soc": "Qualcomm SM6115 Snapdragon 662",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/gta4l/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/gta4l/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/gta4l/"
+  ],
+  "manual": false
+}

@@ -1,0 +1,45 @@
+{
+  "codename": "dubai",
+  "names": [
+    "Motorola edge 30",
+    "XT2203-1"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm SM7325-AE Snapdragon 778G+ 5G",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/dubai/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/dubai/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/dubai/"
+  ],
+  "manual": false
+}

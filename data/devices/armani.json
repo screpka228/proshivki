@@ -1,0 +1,44 @@
+{
+  "codename": "armani",
+  "names": [
+    "Xiaomi Redmi 1S"
+  ],
+  "brand": "Xiaomi",
+  "soc": "Qualcomm MSM8226 Snapdragon 400",
+  "android_range": null,
+  "bootloader": {
+    "status": "wait",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "Способ установки в вики LineageOS — через Mi Unlock; срок ожидания не указан."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/armani/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/armani/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/armani/"
+  ],
+  "manual": false
+}

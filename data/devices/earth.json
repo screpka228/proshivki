@@ -1,0 +1,46 @@
+{
+  "codename": "earth",
+  "names": [
+    "Xiaomi Redmi 12C",
+    "Xiaomi Redmi 12C NFC",
+    "Xiaomi POCO C55"
+  ],
+  "brand": "Xiaomi",
+  "soc": "MediaTek Helio G85",
+  "android_range": null,
+  "bootloader": {
+    "status": "wait",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "Способ установки в вики LineageOS — через Mi Unlock; срок ожидания не указан."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/earth/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/earth/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/earth/"
+  ],
+  "manual": false
+}

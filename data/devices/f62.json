@@ -1,0 +1,49 @@
+{
+  "codename": "f62",
+  "names": [
+    "Samsung Galaxy F62",
+    "SM-E625F",
+    "SM-E625F/DS",
+    "Samsung Galaxy M62",
+    "SM-M625F",
+    "SM-M625F/DS"
+  ],
+  "brand": "Samsung",
+  "soc": "Samsung Exynos 9825",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/f62/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/f62/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/f62/"
+  ],
+  "manual": false
+}

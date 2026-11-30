@@ -1,0 +1,47 @@
+{
+  "codename": "castor",
+  "names": [
+    "Sony Xperia Tablet Z2 LTE",
+    "SGP521",
+    "SGP541",
+    "SGP551"
+  ],
+  "brand": "Sony",
+  "soc": "Qualcomm MSM8974AC Snapdragon 801",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/castor/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/castor/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/castor/"
+  ],
+  "manual": false
+}

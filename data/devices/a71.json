@@ -1,0 +1,48 @@
+{
+  "codename": "a71",
+  "names": [
+    "Samsung Galaxy A71",
+    "SM-A715F",
+    "SM-A715F/DS",
+    "SM-A715F/DSN",
+    "SM-A715F/DSM"
+  ],
+  "brand": "Samsung",
+  "soc": "Qualcomm SM7150-AA Snapdragon 730",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a71/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a71/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/a71/"
+  ],
+  "manual": false
+}

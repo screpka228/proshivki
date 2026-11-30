@@ -1,0 +1,48 @@
+{
+  "codename": "alphaplus",
+  "names": [
+    "LG G8 ThinQ",
+    "LM-G820UM",
+    "LM-G820QM",
+    "LG G8 ThinQ (Korea)",
+    "LM-G820N"
+  ],
+  "brand": "LG",
+  "soc": "Qualcomm SM8150 Snapdragon 855",
+  "android_range": null,
+  "bootloader": {
+    "status": "impossible",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "По данным вики LineageOS, загрузчик не разблокируется."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/alphaplus/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/alphaplus/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/alphaplus/"
+  ],
+  "manual": false
+}

@@ -1,0 +1,47 @@
+{
+  "codename": "caihong",
+  "names": [
+    "OnePlus Pad Pro",
+    "OPD2404",
+    "OnePlus Pad 2",
+    "OPD2403"
+  ],
+  "brand": "OnePlus",
+  "soc": "Qualcomm SM8650 Snapdragon 8 Gen3",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/caihong/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/caihong/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/caihong/"
+  ],
+  "manual": false
+}

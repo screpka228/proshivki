@@ -1,0 +1,50 @@
+{
+  "codename": "a5y17lte",
+  "names": [
+    "Samsung Galaxy A5 (2017)",
+    "SM-A520F",
+    "SM-A520F/DS",
+    "SM-A520K",
+    "SM-A520L",
+    "SM-A520S",
+    "SM-A520W"
+  ],
+  "brand": "Samsung",
+  "soc": "Samsung Exynos 7880",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a5y17lte/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a5y17lte/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/a5y17lte/"
+  ],
+  "manual": false
+}

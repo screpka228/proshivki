@@ -1,0 +1,52 @@
+{
+  "codename": "anne",
+  "names": [
+    "Huawei P20 Lite",
+    "ANE-LX1",
+    "ANE-LX2",
+    "ANE-LX3",
+    "ANE-LX2J",
+    "ANE-AL00",
+    "ANE-L23",
+    "ANE-L22",
+    "ANE-L21"
+  ],
+  "brand": "Huawei",
+  "soc": "HiSilicon Kirin 659",
+  "android_range": null,
+  "bootloader": {
+    "status": "impossible",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "По данным вики LineageOS, загрузчик не разблокируется."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/anne/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/anne/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/anne/"
+  ],
+  "manual": false
+}

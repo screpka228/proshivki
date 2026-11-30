@@ -1,0 +1,51 @@
+{
+  "codename": "a7xelte",
+  "names": [
+    "Samsung Galaxy A7 (2016)",
+    "SM-A710F",
+    "SM-A710F/DS",
+    "SM-A710M",
+    "SM-A710Y",
+    "SM-A710K",
+    "SM-A710L",
+    "SM-A710S"
+  ],
+  "brand": "Samsung",
+  "soc": "Samsung Exynos 7580",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a7xelte/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a7xelte/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/a7xelte/"
+  ],
+  "manual": false
+}

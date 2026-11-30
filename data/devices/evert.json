@@ -1,0 +1,51 @@
+{
+  "codename": "evert",
+  "names": [
+    "Motorola moto g6 plus",
+    "XT1926-2",
+    "XT1926-3",
+    "XT1926-5",
+    "XT1926-6",
+    "XT1926-7",
+    "XT1926-8",
+    "XT1926-9"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm SDM630 Snapdragon 630",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/evert/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/evert/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/evert/"
+  ],
+  "manual": false
+}

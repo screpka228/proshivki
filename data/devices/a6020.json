@@ -1,0 +1,50 @@
+{
+  "codename": "a6020",
+  "names": [
+    "Lenovo Vibe K5",
+    "A6020a40",
+    "A6020a41",
+    "A6020a46",
+    "A6020l36",
+    "A6020l37",
+    "Lenovo Vibe K5 Plus"
+  ],
+  "brand": "Lenovo",
+  "soc": "Qualcomm MSM8929 Snapdragon 415",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/A6020/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/A6020/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/A6020/"
+  ],
+  "manual": false
+}

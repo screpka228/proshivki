@@ -1,0 +1,46 @@
+{
+  "codename": "a73xq",
+  "names": [
+    "Samsung Galaxy A73 5G",
+    "SM-A736B",
+    "SM-A736B/DS"
+  ],
+  "brand": "Samsung",
+  "soc": "Qualcomm SM7325 Snapdragon 778G 5G",
+  "android_range": null,
+  "bootloader": {
+    "status": "impossible",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "По данным вики LineageOS, загрузчик не разблокируется."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a73xq/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a73xq/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/a73xq/"
+  ],
+  "manual": false
+}

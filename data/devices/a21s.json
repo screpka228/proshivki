@@ -1,0 +1,49 @@
+{
+  "codename": "a21s",
+  "names": [
+    "Samsung Galaxy A21s",
+    "SM-A217F",
+    "SM-A217M",
+    "SM-A217F/DS",
+    "SM-A217F/DSN",
+    "SM-A217M/DS"
+  ],
+  "brand": "Samsung",
+  "soc": "Samsung Exynos 850",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a21s/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a21s/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/a21s/"
+  ],
+  "manual": false
+}

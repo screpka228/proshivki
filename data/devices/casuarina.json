@@ -1,0 +1,47 @@
+{
+  "codename": "casuarina",
+  "names": [
+    "Vsmart Joy 3",
+    "V430A",
+    "Vsmart Joy 3+",
+    "V430E"
+  ],
+  "brand": "Vsmart",
+  "soc": "Qualcomm SDM632 Snapdragon 632",
+  "android_range": null,
+  "bootloader": {
+    "status": "impossible",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": "По данным вики LineageOS, загрузчик не разблокируется."
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/casuarina/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/casuarina/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/casuarina/"
+  ],
+  "manual": false
+}

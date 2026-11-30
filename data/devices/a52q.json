@@ -1,0 +1,48 @@
+{
+  "codename": "a52q",
+  "names": [
+    "Samsung Galaxy A52 4G",
+    "SM-A525F",
+    "SM-A525M",
+    "SM-A525F/DS",
+    "SM-A525M/DS"
+  ],
+  "brand": "Samsung",
+  "soc": "Qualcomm SM7125 Snapdragon 720G",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a52q/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/a52q/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/a52q/"
+  ],
+  "manual": false
+}

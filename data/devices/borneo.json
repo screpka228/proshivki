@@ -1,0 +1,48 @@
+{
+  "codename": "borneo",
+  "names": [
+    "Motorola moto g power 2021",
+    "XT2117-1",
+    "XT2117-2",
+    "XT2117-3",
+    "XT2117-4"
+  ],
+  "brand": "Motorola",
+  "soc": "Qualcomm SM6115 Snapdragon 662",
+  "android_range": null,
+  "bootloader": {
+    "status": "unknown",
+    "wait_days": null,
+    "method": null,
+    "guide_url": null,
+    "notes": null
+  },
+  "recovery": [
+    {
+      "name": "Lineage Recovery",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/borneo/"
+    }
+  ],
+  "roms": [
+    {
+      "name": "LineageOS",
+      "android": null,
+      "status": "active",
+      "official": true,
+      "url": "https://wiki.lineageos.org/devices/borneo/"
+    }
+  ],
+  "treble_gsi": null,
+  "difficulty": null,
+  "links": {
+    "4pda": null,
+    "xda": null
+  },
+  "image": null,
+  "updated": "2026-11-30",
+  "sources": [
+    "https://wiki.lineageos.org/devices/borneo/"
+  ],
+  "manual": false
+}
